@@ -1,0 +1,28 @@
+# === Python / FastAPI ===
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# === Flutter / Dart ===
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.packages
+build/
+*.jks
+*.key
+
+# === Docker та База Даних ===
+pgdata/
+postgres-data/
+*.sql.gz
+
+# === IDE та ОС ===
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
